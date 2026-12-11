@@ -1,22 +1,19 @@
 # Project Screenshots
 
-This folder is reserved for visual evidence from the NovaMart cross-platform analytics work.
+This folder contains five visual evidence files from the NovaMart cross-platform analytics work.
 
-## Screenshots received
+## Screenshot index
 
-The following five screenshots were supplied in the project conversation on 11 December 2026. They have been identified, but the image binaries have **not yet been committed to this repository**.
-
-| Screenshot file | Platform | What it shows |
+| File | Platform | What it shows |
 |---|---|---|
-| `Screenshot 2026-12-11 220134.png` | Microsoft Fabric | Warehouse SQL editor showing the table-listing and delivery-performance table logic. |
-| `Screenshot 2026-12-11 220300.png` | Databricks | Notebook output showing delivery-status counts and table inspection. |
-| `Screenshot 2026-12-11 220414.png` | Databricks Genie | Monthly order-count question and chart. |
-| `Screenshot 2026-12-11 220434.png` | Databricks Genie | Top 10 product categories by revenue chart and summary. |
-| `Screenshot 2026-12-11 220450.png` | Google BigQuery | SQL editor showing the KPI benchmark query. |
+| [bigquery_kpi_benchmarks.png](bigquery_kpi_benchmarks.png) | Google BigQuery | SQL editor showing the KPI benchmark query. |
+| [databricks_delivery_status_results.png](databricks_delivery_status_results.png) | Databricks | Notebook output showing delivery-status counts and table inspection. |
+| [fabric_warehouse_sql_editor.png](fabric_warehouse_sql_editor.png) | Microsoft Fabric | Warehouse SQL editor showing table-listing and delivery-performance table logic. |
+| [genie_monthly_order_count.png](genie_monthly_order_count.png) | Databricks Genie | Monthly order-count question and chart. |
+| [genie_top_product_categories.png](genie_top_product_categories.png) | Databricks Genie | Top 10 product categories by revenue chart and summary. |
 
-## Evidence status
+## Evidence interpretation
 
-- Screenshot contents have been reviewed for identification.
-- This index records the received evidence and its context.
-- Add the original image files to this folder to make them directly viewable from GitHub.
-- Do not interpret a screenshot of SQL in an editor as proof that the query ran successfully; execution evidence should show the result or successful run status.
+- The five PNG files are committed in this repository and can be opened directly from the links above.
+- A screenshot of SQL in an editor shows the query text, not necessarily a successful execution.
+- Use the Genie evaluation notes and project report for the recorded test outcomes and their limitations.
