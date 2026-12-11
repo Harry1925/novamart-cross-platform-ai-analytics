@@ -130,7 +130,7 @@ The 2,965 not-delivered orders are excluded from the rate denominator.
 - `docs/Business_KPI_Definitions.md` — KPI meanings and shared calculation rules.
 - `docs/KPI_Changes_and_Corrections.md` — traceable notes on KPI 2 and KPI 14 changes.
 - `evidence/genie/GENIE_EVALUATION_RESULTS.md` — text-based summary of Genie prompts and response results.
-- `evidence/screenshots/` — location reserved for visual evidence.
+- `evidence/screenshots/` — five uploaded platform screenshots; see the [screenshot index](../evidence/screenshots/README.md) for links and descriptions.
 
 ## 8. Important interpretation
 
