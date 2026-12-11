@@ -122,11 +122,7 @@ The 2,965 not-delivered orders are excluded from the rate denominator.
 - A full reconciliation proving every KPI returns identical results across all three platforms.
 - A complete screenshot set or exact generated-SQL capture for every Genie test.
 
-## 7. Suggested CEO explanation
-
-> “I built a cross-platform e-commerce analytics benchmark using the Olist dataset. I prepared a common 10-table analytical model, created a derived delivery-performance table, and developed 16 business KPIs in Databricks, BigQuery, and Fabric. I also configured and tested Databricks Genie with representative business questions. During validation, I corrected the monthly revenue growth logic to account for missing months and corrected delivery classification, which changed the late-delivery rate from 6.77% to 8.11%. The wider goal was to compare natural-language data agents across all three platforms, but that part was limited by access prerequisites: Fabric Data Agent needed F2-or-higher capacity, and the BigQuery agent could not be saved because billing was unavailable. So the analytics and Databricks Genie work progressed, while the full three-platform agent benchmark remains incomplete.”
-
-## 8. Repository guide
+## 7. Repository guide
 
 - `sql/databricks/` — Databricks data model, KPI, and validation SQL.
 - `sql/bigquery/` — BigQuery validation, delivery-performance, and KPI SQL.
@@ -136,6 +132,6 @@ The 2,965 not-delivered orders are excluded from the rate denominator.
 - `evidence/genie/GENIE_EVALUATION_RESULTS.md` — text-based summary of Genie prompts and response results.
 - `evidence/screenshots/` — location reserved for visual evidence.
 
-## 9. Important interpretation
+## 8. Important interpretation
 
 This repository documents the SQL and project evidence collected so far. The presence of a query file does not by itself prove that every query was executed successfully or that all three platforms produced reconciled results. Platform-agent limitations and validation gaps are stated explicitly rather than presented as completed work.
