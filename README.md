@@ -35,11 +35,13 @@ See [Business KPI Definitions](docs/Business_KPI_Definitions.md) for calculation
 ## Repository guide
 
 - [Final project report](docs/FINAL_PROJECT_REPORT.md) — implementation summary, results, limitations.
-- [Databricks SQL](sql/databricks/) — data model, KPI queries, and validation.
-- [BigQuery SQL](sql/bigquery/) — validation, delivery-performance, and KPI queries.
-- [Fabric SQL](sql/fabric/) — delivery-performance and KPI queries.
+- [Business KPI definitions](docs/Business_KPI_Definitions.md) — shared KPI meanings and calculation rules.
+- [KPI changes and corrections](docs/KPI_Changes_and_Corrections.md) — query provenance and corrections.
+- [Databricks SQL](sql/databricks/) — [folder guide](sql/databricks/README.md), data model, KPI queries, and validation.
+- [BigQuery SQL](sql/bigquery/) — [folder guide](sql/bigquery/README.md), validation, delivery-performance, and KPI queries.
+- [Fabric SQL](sql/fabric/) — [folder guide](sql/fabric/README.md), delivery-performance and KPI queries.
 - [Genie evaluation results](evidence/genie/GENIE_EVALUATION_RESULTS.md) — prompts and response summaries from the supplied export.
-- [Screenshots evidence folder](evidence/screenshots/) — reserved for visual evidence.
+- [Screenshots evidence](evidence/screenshots/) — five platform screenshots with a [screenshot index](evidence/screenshots/README.md).
 
 ## Important calculation rules
 
@@ -53,7 +55,7 @@ See [Business KPI Definitions](docs/Business_KPI_Definitions.md) for calculation
 
 ## Key validation notes
 
-- The monthly revenue growth correction uses a continuous calendar, fills missing months with zero, and returns NULL growth when the previous month's revenue is zero.
+- The monthly revenue growth correction documented in the Databricks KPI SQL uses a continuous calendar, fills missing months with zero, and returns NULL growth when the previous month's revenue is zero. The Fabric and BigQuery SQL versions should be checked separately before claiming identical month-gap behavior.
 - The later corrected delivery result recorded in the Genie export is 7,827 late orders out of 96,476 delivered orders (8.11%). The earlier result (6.77%) is retained in the evidence as the pre-correction result.
 - SQL files document the project implementation, but their presence does not prove every query was independently executed or that every KPI was reconciled across all platforms.
 
