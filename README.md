@@ -36,6 +36,7 @@ See [Business KPI Definitions](docs/Business_KPI_Definitions.md) for calculation
 
 - [Final project report](docs/FINAL_PROJECT_REPORT.md) — implementation summary, results, limitations.
 - [Business KPI definitions](docs/Business_KPI_Definitions.md) — shared KPI meanings and calculation rules.
+- [KPI validation matrix](docs/KPI_VALIDATION_MATRIX.md) — evidence-based status for all 16 KPIs across Databricks, BigQuery, and Fabric.
 - [KPI changes and corrections](docs/KPI_Changes_and_Corrections.md) — query provenance and corrections.
 - [Databricks SQL](sql/databricks/) — [folder guide](sql/databricks/README.md), data model, KPI queries, and validation.
 - [BigQuery SQL](sql/bigquery/) — [folder guide](sql/bigquery/README.md), validation, delivery-performance, and KPI queries.
